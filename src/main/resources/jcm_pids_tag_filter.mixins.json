@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "com.soraaris.jcmpidstagfilter.mixin",
+  "refmap": "jcm_pids_tag_filter.refmap.json",
+  "compatibilityLevel": "JAVA_17",
+  "client": [
+    "PIDSPresetScreenMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

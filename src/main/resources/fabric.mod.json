@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "jcm_pids_tag_filter",
+  "version": "${version}",
+  "name": "JCM PIDS Tag Filter",
+  "description": "Adds custom tags and tag filtering to Joban Client Mod PIDS presets.",
+  "authors": ["SoraARIS"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.soraaris.jcmpidstagfilter.PidsTagFilterClient"
+    ]
+  },
+  "mixins": [
+    "jcm_pids_tag_filter.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "fabric": "*",
+    "minecraft": "1.20.1",
+    "mtr": ">=4.0.5 <4.1",
+    "jsblock": "2.3.0+1.20.1"
+  }
+}
